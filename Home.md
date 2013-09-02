@@ -1,1 +1,1 @@
-Welcome to the kalq wiki!
+Have a look at [http://labs.jay-wick.com/kalq](http://labs.jay-wick.com/kalq) for the project page
